@@ -3,7 +3,8 @@ function colle($x, $y) {
 
     for($ligne=0; $ligne<$x; $ligne++) 
         {
-        for($colone=0; $colone<$y; $colone++){
+        for($colone=0; $colone<$y; $colone++)
+        {
             echo "0";
         }
         {
